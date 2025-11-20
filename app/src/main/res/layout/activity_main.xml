@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/Background"
+    android:gravity="top|center"
+    android:padding="10dp">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome"
+        android:textColor="#FFFFFF"
+        android:textSize="20dp"
+        android:textStyle="bold"
+
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GDG IIIT Lucknow App"
+        android:textColor="#FFFFFF"
+        android:textSize="20dp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/shape"
+
+        >
+
+    </ImageView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="537dp"
+
+        android:layout_marginTop="20dp"
+        android:background="@drawable/shape"
+        android:orientation="vertical">
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="155dp"
+            android:text="Get Started with us!"
+            android:textColor="#FFFFFF"
+            android:textSize="15dp"
+            android:textStyle="bold">
+
+
+        </TextView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Create Account!"
+            android:textColor="#FFFFFF"
+            android:textSize="15dp"
+            android:textStyle="bold">
+
+        </TextView>
+
+
+        <EditText
+            android:id="@+id/fullName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/shape2"
+            android:backgroundTint="#FFFFFF"
+            android:drawableStart="@drawable/outline_account_circle_24"
+            android:hint="Full Name"
+            android:textColor="@android:color/black"
+            android:textColorHint="@android:color/white" />
+
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/shape2"
+            android:backgroundTint="#FFFFFF"
+            android:drawableStart="@drawable/outline_apps_24"
+            android:hint="Password"
+            android:textColor="@android:color/black"
+            android:textColorHint="@android:color/white" />
+
+
+        <EditText
+
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/shape2"
+            android:backgroundTint="#FFFFFF"
+            android:drawableStart="@drawable/outline_approval_24"
+            android:hint="Confirm Password"
+            android:textColor="@android:color/black"
+            android:textColorHint="@android:color/white" />
+
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:layout_gravity="center"
+            android:text="Update Profile"
+            android:backgroundTint="#FFFF00">
+        </Button>
+
+        
+
+
+
+    </LinearLayout>
+
+
+</LinearLayout>
+
+
+
